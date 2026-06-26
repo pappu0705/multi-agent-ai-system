@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+cafe-website/__pycache__/
+cafe-website/.pytest_cache/

@@ -1,0 +1,207 @@
+
+/* General Body Styles */
+body {
+    font-family: 'Georgia', serif; /* A classic, elegant font */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #fdfaf6; /* A warm, off-white background */
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background: #5c4033; /* Darker brown for the header */
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em;
+    font-family: 'Playfair Display', serif; /* A more decorative font for the name */
+    letter-spacing: 2px;
+}
+
+/* Navigation Styles */
+nav ul {
+    padding: 0;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #8b6b5a; /* Lighter brown on hover */
+}
+
+/* Main Content Styles */
+main {
+    padding: 20px;
+    max-width: 960px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    color: #5c4033;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Section Styling */
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fdfaf6; /* Light background for sections */
+    border-radius: 6px;
+    border-left: 5px solid #a07d6a; /* A subtle accent border */
+}
+
+.section p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Home Page Specifics */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: url('https://via.placeholder.com/1200x400/8B6B5A/FFFFFF?text=Welcome+to+le+cafe') no-repeat center center/cover;
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h2 {
+    color: #fff;
+    font-size: 3.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.5em;
+    font-style: italic;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* Menu Page Specifics */
+.menu-category {
+    margin-bottom: 40px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 20px;
+}
+
+.menu-category:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.menu-category h3 {
+    color: #a07d6a;
+    font-size: 1.8em;
+    border-bottom: 2px solid #a07d6a;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 8px 0;
+    border-bottom: 1px dotted #eee;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item-name {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #5c4033;
+}
+
+.menu-item-price {
+    color: #777;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+/* Contact Page Specifics */
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #444;
+}
+
+.contact-info strong {
+    color: #5c4033;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info ul li {
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.map-placeholder {
+    background-color: #eee;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    border: 1px solid #ddd;
+    margin-top: 30px;
+    font-style: italic;
+    border-radius: 6px;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #5c4033;
+    color: #fff;
+    margin-top: 30px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}

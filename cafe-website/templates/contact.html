@@ -1,0 +1,30 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Get in Touch with le cafe</h2>
+    <div class="section contact-info">
+        <h3>Visit Us</h3>
+        <p><strong>Address:</strong> {{ contact_info.address }}</p>
+        <p><strong>Phone:</strong> {{ contact_info.phone }}</p>
+        <p><strong>Email:</strong> <a href="mailto:{{ contact_info.email }}">{{ contact_info.email }}</a></p>
+    </div>
+
+    <div class="section contact-info">
+        <h3>Opening Hours</h3>
+        <ul>
+            {% for hour in contact_info.hours %}
+                <li>{{ hour }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>Find Us on the Map</h3>
+        <div class="map-placeholder">
+            [Placeholder for Google Maps Embed]
+            <br>
+            (You would embed a map here, e.g., from Google Maps, using an iframe)
+        </div>
+    </div>
+{% endblock %}
